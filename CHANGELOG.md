@@ -1,5 +1,14 @@
 # Changelog
 
+## [3.66.0](https://github.com/openai/openai-python/compare/v3.65.0...v3.66.0) (2026-12-06)
+
+
+### Features
+
+* **api:** add moderation options to image edits ([#4380](https://github.com/openai/openai-python/issues/4380)) ([22bb481](https://github.com/openai/openai-python/commit/22bb48120f0835d23f049e198f95dcb29d982c2f))
+* **api:** add subagent token usage ([#4373](https://github.com/openai/openai-python/issues/4373)) ([1dc6f02](https://github.com/openai/openai-python/commit/1dc6f02f737e442ba0351fe71f1bb3a5c5c1b82a))
+* **api:** support cyber access programs on agent sessions ([#4378](https://github.com/openai/openai-python/issues/4378)) ([05bd7a3](https://github.com/openai/openai-python/commit/05bd7a3cf813353cb0f76355fea2cc346dcc6e6a))
+
 ## [3.65.0](https://github.com/openai/openai-python/compare/v3.64.0...v3.65.0) (2026-12-05)
 
 
